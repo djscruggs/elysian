@@ -1,0 +1,116 @@
+# Dependencies
+node_modules/
+bower_components/
+jspm_packages/
+
+# Build outputs
+dist/
+build/
+.next/
+.nuxt/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Ghost specific
+content/data/*.db
+content/data/*.db-shm
+content/data/*.db-wal
+content/data/redirects.json
+content/data/redirects.yaml
+content/logs/
+content/apps/
+content/themes/casper/
+content/adapters/
+versions/*/node_modules/
+versions/*/core/built/
+
+# Ghost development
+.ghost-pid
+ghost-dev.db
+ghost-dev.db-shm
+ghost-dev.db-wal
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+.cache/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Secrets & credentials
+*.pem
+*.key
+*.cert
+*.crt
+secrets/
+credentials/
+
+# Backup files
+*.backup
+*.bak
+*.sql
+*.dump
+
+# Misc
+*.pid
+*.seed
+*.pid.lock
+.eslintcache
+.stylelintcache
